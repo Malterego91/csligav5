@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<title>CS2 Liga v4</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🏆 CS2 Liga v4</h1>
+
+<h2>Dodaj tim</h2>
+<input id="teamName">
+<button onclick="addTeam()">Dodaj</button>
+
+<h2>Dodaj igrača</h2>
+
+<input id="nickname">
+<select id="teamSelect"></select>
+
+<button onclick="addPlayer()">Dodaj</button>
+
+<h2>Statistika meča</h2>
+
+<select id="playerSelect"></select>
+
+<input id="kills" placeholder="kills">
+<input id="assists" placeholder="assists">
+<input id="deaths" placeholder="deaths">
+<input id="headshots" placeholder="hs">
+<input id="damage" placeholder="damage">
+<input id="rounds" placeholder="rounds">
+<input id="mvp" placeholder="mvp">
+
+<button onclick="addStats()">Dodaj</button>
+
+<h2>Leaderboard</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>#</th>
+<th>Player</th>
+<th>Team</th>
+<th>Rating</th>
+<th>K</th>
+<th>D</th>
+<th>ADR</th>
+</tr>
+</thead>
+
+<tbody id="playerTable"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
